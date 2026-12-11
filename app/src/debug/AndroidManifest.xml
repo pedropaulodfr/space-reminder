@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug builds only: test data for checks on the Moto G. Not present in the release APK. -->
+        <receiver android:name=".DebugSeedReceiver" android:exported="true">
+            <intent-filter><action android:name="com.spacedev.reminder.DEBUG_SEED" /></intent-filter>
+        </receiver>
+    </application>
+</manifest>

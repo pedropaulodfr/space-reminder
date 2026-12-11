@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Only used on Android 12+; the Moto G (API 22) grants exact alarms freely. -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="false"
+        android:icon="@drawable/ic_launcher"
+        android:label="Space Reminder"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.Space.Dark">
+
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask"
+            android:configChanges="keyboardHidden" android:showOnLockScreen="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.recurring.RecurringListActivity" />
+        <activity android:name=".ui.recurring.RecurringEditActivity" android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.one_time.OneTimeListActivity" />
+        <activity android:name=".ui.one_time.OneTimeEditActivity" android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.history.HistoryActivity" />
+        <activity android:name=".ui.settings.SettingsActivity" />
+
+        <receiver android:name=".receivers.AlarmReceiver" android:exported="false" />
+        <receiver android:name=".receivers.NotificationActionReceiver" android:exported="false" />
+        <receiver android:name=".receivers.ScreenReceiver" android:exported="false" />
+        <receiver android:name=".receivers.BootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <receiver android:name=".receivers.AdminReceiver" android:exported="true"
+            android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data android:name="android.app.device_admin" android:resource="@xml/device_admin" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

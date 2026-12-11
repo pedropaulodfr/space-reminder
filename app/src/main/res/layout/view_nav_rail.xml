@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomNav" android:layout_width="64dp" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:background="?attr/srSurface">
+    <TextView android:id="@+id/navHome" style="@style/NavItem" android:layout_width="match_parent" android:layout_height="52dp" android:layout_weight="0" android:paddingTop="4dp" android:text="Painel" app:drawableTopCompat="@drawable/ic_grid" app:drawableTint="?attr/srInk2" />
+    <TextView android:id="@+id/navRecurring" style="@style/NavItem" android:layout_width="match_parent" android:layout_height="52dp" android:layout_weight="0" android:paddingTop="4dp" android:text="Contas" app:drawableTopCompat="@drawable/ic_repeat" app:drawableTint="?attr/srInk2" />
+    <TextView android:id="@+id/navOneTime" style="@style/NavItem" android:layout_width="match_parent" android:layout_height="52dp" android:layout_weight="0" android:paddingTop="4dp" android:text="Avulsos" app:drawableTopCompat="@drawable/ic_calendar" app:drawableTint="?attr/srInk2" />
+    <TextView android:id="@+id/navHistory" style="@style/NavItem" android:layout_width="match_parent" android:layout_height="52dp" android:layout_weight="0" android:paddingTop="4dp" android:text="Histórico" app:drawableTopCompat="@drawable/ic_history" app:drawableTint="?attr/srInk2" />
+    <TextView android:id="@+id/navSettings" style="@style/NavItem" android:layout_width="match_parent" android:layout_height="52dp" android:layout_weight="0" android:paddingTop="4dp" android:text="Ajustes" app:drawableTopCompat="@drawable/ic_settings" app:drawableTint="?attr/srInk2" />
+</LinearLayout>

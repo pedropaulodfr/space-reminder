@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="srBg" format="color" /><attr name="srSurface" format="color" /><attr name="srSurface2" format="color" />
+    <attr name="srLine" format="color" /><attr name="srField" format="color" />
+    <attr name="srInk" format="color" /><attr name="srInk2" format="color" />
+    <attr name="srBrand" format="color" /><attr name="srBrandTint" format="color" /><attr name="srOnBrand" format="color" />
+    <attr name="srOver" format="color" /><attr name="srOverTint" format="color" />
+    <attr name="srToday" format="color" /><attr name="srTodayTint" format="color" />
+    <attr name="srSoon" format="color" /><attr name="srSoonTint" format="color" />
+    <attr name="srPaid" format="color" /><attr name="srPaidTint" format="color" />
+    <attr name="srPendTint" format="color" />
+</resources>

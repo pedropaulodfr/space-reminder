@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Approved palette (Fase 1). Dark is the panel default. -->
+    <color name="dark_bg">#0D1321</color>
+    <color name="dark_surface">#131B2B</color>
+    <color name="dark_surface2">#1B2436</color>
+    <color name="dark_line">#253149</color>
+    <color name="dark_field">#3A4866</color>
+    <color name="dark_ink">#EAF0F8</color>
+    <color name="dark_ink2">#A6B2C6</color>
+    <color name="dark_brand">#A7B9FF</color>
+    <color name="dark_brand_tint">#1E2A4A</color>
+    <color name="dark_over">#FF8F86</color>
+    <color name="dark_over_tint">#3B1F27</color>
+    <color name="dark_today">#FFC66E</color>
+    <color name="dark_today_tint">#3A2E19</color>
+    <color name="dark_soon">#7FD7F0</color>
+    <color name="dark_soon_tint">#14303B</color>
+    <color name="dark_paid">#7FE0B0</color>
+    <color name="dark_paid_tint">#15342A</color>
+    <color name="dark_pend_tint">#1B2436</color>
+
+    <color name="light_bg">#F1F4F9</color>
+    <color name="light_surface">#FFFFFF</color>
+    <color name="light_surface2">#E7EBF2</color>
+    <color name="light_line">#D7DDE7</color>
+    <color name="light_field">#B9C2D0</color>
+    <color name="light_ink">#0F1729</color>
+    <color name="light_ink2">#4A5568</color>
+    <color name="light_brand">#3346C8</color>
+    <color name="light_brand_tint">#E1E6FB</color>
+    <color name="light_over">#B3261E</color>
+    <color name="light_over_tint">#FCE6E4</color>
+    <color name="light_today">#8A5300</color>
+    <color name="light_today_tint">#FFEDCF</color>
+    <color name="light_soon">#00677F</color>
+    <color name="light_soon_tint">#D9F1F7</color>
+    <color name="light_paid">#1B6E44</color>
+    <color name="light_paid_tint">#DCF1E5</color>
+    <color name="light_pend_tint">#E7EBF2</color>
+</resources>

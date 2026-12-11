@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Space.Dark" parent="Theme.AppCompat.NoActionBar">
+        <item name="srBg">@color/dark_bg</item><item name="srSurface">@color/dark_surface</item><item name="srSurface2">@color/dark_surface2</item>
+        <item name="srLine">@color/dark_line</item><item name="srField">@color/dark_field</item>
+        <item name="srInk">@color/dark_ink</item><item name="srInk2">@color/dark_ink2</item>
+        <item name="srBrand">@color/dark_brand</item><item name="srBrandTint">@color/dark_brand_tint</item><item name="srOnBrand">@color/dark_bg</item>
+        <item name="srOver">@color/dark_over</item><item name="srOverTint">@color/dark_over_tint</item>
+        <item name="srToday">@color/dark_today</item><item name="srTodayTint">@color/dark_today_tint</item>
+        <item name="srSoon">@color/dark_soon</item><item name="srSoonTint">@color/dark_soon_tint</item>
+        <item name="srPaid">@color/dark_paid</item><item name="srPaidTint">@color/dark_paid_tint</item>
+        <item name="srPendTint">@color/dark_pend_tint</item>
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:colorBackground">@color/dark_bg</item>
+        <item name="android:textColorPrimary">@color/dark_ink</item>
+        <item name="android:textColorSecondary">@color/dark_ink2</item>
+        <item name="android:textColor">@color/dark_ink</item>
+        <item name="android:textColorHint">@color/dark_ink2</item>
+        <item name="colorPrimary">@color/dark_surface</item>
+        <item name="colorPrimaryDark">@color/dark_bg</item>
+        <item name="colorAccent">@color/dark_brand</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+        <item name="alertDialogTheme">@style/Dialog.Theme.Space.Dark</item>
+        <item name="android:datePickerDialogTheme">@style/Picker.Dark</item>
+        <item name="android:timePickerDialogTheme">@style/Picker.Dark</item>
+    </style>
+    <style name="Dialog.Theme.Space.Dark" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:colorBackground">@color/dark_surface</item>
+        <item name="android:textColorSecondary">@color/dark_ink2</item>
+        <item name="colorAccent">@color/dark_brand</item>
+        <item name="android:textColorPrimary">@color/dark_ink</item>
+        <item name="android:textColor">@color/dark_ink</item>
+    </style>
+    <style name="Theme.Space.Light" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="srBg">@color/light_bg</item><item name="srSurface">@color/light_surface</item><item name="srSurface2">@color/light_surface2</item>
+        <item name="srLine">@color/light_line</item><item name="srField">@color/light_field</item>
+        <item name="srInk">@color/light_ink</item><item name="srInk2">@color/light_ink2</item>
+        <item name="srBrand">@color/light_brand</item><item name="srBrandTint">@color/light_brand_tint</item><item name="srOnBrand">#FFFFFF</item>
+        <item name="srOver">@color/light_over</item><item name="srOverTint">@color/light_over_tint</item>
+        <item name="srToday">@color/light_today</item><item name="srTodayTint">@color/light_today_tint</item>
+        <item name="srSoon">@color/light_soon</item><item name="srSoonTint">@color/light_soon_tint</item>
+        <item name="srPaid">@color/light_paid</item><item name="srPaidTint">@color/light_paid_tint</item>
+        <item name="srPendTint">@color/light_pend_tint</item>
+        <item name="android:windowBackground">@color/light_bg</item>
+        <item name="android:colorBackground">@color/light_bg</item>
+        <item name="android:textColorPrimary">@color/light_ink</item>
+        <item name="android:textColorSecondary">@color/light_ink2</item>
+        <item name="android:textColor">@color/light_ink</item>
+        <item name="android:textColorHint">@color/light_ink2</item>
+        <item name="colorPrimary">@color/light_surface</item>
+        <item name="colorPrimaryDark">@color/light_bg</item>
+        <item name="colorAccent">@color/light_brand</item>
+        <item name="android:statusBarColor">@color/light_bg</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">16sp</item>
+        <item name="alertDialogTheme">@style/Dialog.Theme.Space.Light</item>
+        <item name="android:datePickerDialogTheme">@style/Picker.Light</item>
+        <item name="android:timePickerDialogTheme">@style/Picker.Light</item>
+    </style>
+    <style name="Dialog.Theme.Space.Light" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:colorBackground">@color/light_surface</item>
+        <item name="android:textColorSecondary">@color/light_ink2</item>
+        <item name="colorAccent">@color/light_brand</item>
+        <item name="android:textColorPrimary">@color/light_ink</item>
+        <item name="android:textColor">@color/light_ink</item>
+    </style>
+    <style name="Txt" />
+    <style name="Txt.Title"><item name="android:textSize">20sp</item><item name="android:fontFamily">sans-serif-medium</item><item name="android:textColor">?attr/srInk</item></style>
+    <style name="Txt.Name"><item name="android:textSize">15sp</item><item name="android:fontFamily">sans-serif-medium</item><item name="android:textColor">?attr/srInk</item><item name="android:singleLine">true</item><item name="android:ellipsize">end</item></style>
+    <style name="Txt.Meta"><item name="android:textSize">13sp</item><item name="android:textColor">?attr/srInk2</item><item name="android:singleLine">true</item><item name="android:ellipsize">end</item><item name="android:fontFeatureSettings">tnum</item></style>
+    <style name="Txt.Section"><item name="android:textSize">15sp</item><item name="android:fontFamily">sans-serif-medium</item><item name="android:textColor">?attr/srInk</item></style>
+    <style name="Txt.Label"><item name="android:textSize">13sp</item><item name="android:textColor">?attr/srInk2</item></style>
+    <style name="Field">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/bg_field</item><item name="android:paddingLeft">14dp</item><item name="android:paddingRight">14dp</item>
+        <item name="android:textSize">16sp</item><item name="android:textColor">?attr/srInk</item><item name="android:singleLine">true</item>
+    </style>
+    <style name="BtnPrimary">
+        <item name="android:layout_height">48dp</item><item name="android:background">@drawable/bg_btn_primary</item>
+        <item name="android:textColor">?attr/srOnBrand</item><item name="android:textSize">15sp</item><item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item><item name="android:gravity">center</item><item name="android:paddingLeft">20dp</item><item name="android:paddingRight">20dp</item>
+    </style>
+    <style name="BtnOutline" parent="BtnPrimary">
+        <item name="android:background">@drawable/bg_btn_outline</item><item name="android:textColor">?attr/srInk</item>
+    </style>
+    <style name="BtnTonal" parent="BtnPrimary">
+        <item name="android:background">@drawable/bg_btn_tonal</item><item name="android:textColor">?attr/srBrand</item>
+    </style>
+    <style name="NavItem">
+        <item name="android:layout_width">0dp</item><item name="android:layout_height">match_parent</item><item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item><item name="android:textSize">13sp</item><item name="android:textColor">?attr/srInk2</item>
+        <item name="android:drawablePadding">2dp</item><item name="android:paddingTop">6dp</item><item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+    <!-- System date/time pickers tinted with the approved brand colour. -->
+    <style name="Picker.Dark" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">@color/dark_brand</item>
+        <item name="android:colorPrimary">@color/dark_brand</item>
+    </style>
+    <style name="Picker.Light" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/light_brand</item>
+        <item name="android:colorPrimary">@color/light_brand</item>
+    </style>
+</resources>

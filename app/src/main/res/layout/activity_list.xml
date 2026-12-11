@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/srBg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingLeft="16dp" android:paddingRight="16dp">
+            <ImageButton android:id="@+id/back" android:layout_width="48dp" android:layout_height="48dp" android:layout_marginLeft="-12dp"
+                android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_back" android:tint="?attr/srInk"
+                android:contentDescription="Voltar" android:visibility="gone" />
+            <TextView android:id="@+id/screenTitle" style="@style/Txt.Title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:singleLine="true" />
+            <TextView android:id="@+id/action" style="@style/BtnTonal" android:layout_width="wrap_content" android:layout_height="40dp" android:visibility="gone" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="?attr/srLine" />
+        <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+            <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+                android:paddingLeft="16dp" android:paddingRight="16dp" android:paddingBottom="16dp" />
+        </ScrollView>
+        <LinearLayout android:id="@+id/formButtons" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal"
+            android:padding="12dp" android:visibility="gone">
+            <TextView android:id="@+id/cancel" style="@style/BtnOutline" android:layout_width="0dp" android:layout_weight="1" android:text="Cancelar" />
+            <TextView android:id="@+id/save" style="@style/BtnPrimary" android:layout_width="0dp" android:layout_weight="1" android:layout_marginLeft="8dp" android:text="Salvar" />
+        </LinearLayout>
+        <include android:id="@+id/navInclude" layout="@layout/view_bottom_nav" />
+    </LinearLayout>
+    <include layout="@layout/view_undo" />
+</FrameLayout>

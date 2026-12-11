@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="?attr/srBg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal">
+        <include layout="@layout/view_nav_rail" />
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="?attr/srLine" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical"
+            android:paddingLeft="12dp" android:paddingRight="12dp" android:paddingBottom="8dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="52dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:id="@+id/clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-condensed-light"
+                    android:textSize="36sp" android:includeFontPadding="false" android:fontFeatureSettings="tnum" android:textColor="?attr/srInk" tools:text="06:42" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginLeft="10dp" android:orientation="vertical">
+                    <TextView android:id="@+id/weekday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:fontFamily="sans-serif-medium" android:textColor="?attr/srInk" />
+                    <TextView android:id="@+id/date" style="@style/Txt.Meta" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/counterOver" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginLeft="8dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="10dp">
+                    <TextView android:id="@+id/countOver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-condensed" android:textStyle="bold" android:textSize="22sp" android:fontFeatureSettings="tnum" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="atrasadas" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="?attr/srInk" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/counterToday" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginLeft="8dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="10dp">
+                    <TextView android:id="@+id/countToday" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-condensed" android:textStyle="bold" android:textSize="22sp" android:fontFeatureSettings="tnum" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="hoje" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="?attr/srInk" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/counterSoon" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginLeft="8dp" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="10dp" android:paddingRight="10dp">
+                    <TextView android:id="@+id/countSoon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="sans-serif-condensed" android:textStyle="bold" android:textSize="22sp" android:fontFeatureSettings="tnum" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6dp" android:text="em 7 dias" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="?attr/srInk" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.spacedev.reminder.ui.MonthRulerView android:id="@+id/ruler" android:layout_width="match_parent" android:layout_height="30dp" android:layout_marginTop="2dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp" android:orientation="horizontal">
+                <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView style="@style/Txt.Section" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Contas do mês" />
+                        <TextView android:id="@+id/recurringSummary" style="@style/Txt.Meta" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    </LinearLayout>
+                    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+                        <ScrollView android:id="@+id/recurringScroll" android:layout_width="match_parent" android:layout_height="match_parent" android:scrollbars="none" android:overScrollMode="never">
+                            <LinearLayout android:id="@+id/recurringList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                        </ScrollView>
+                        <TextView android:id="@+id/moreBelow" android:layout_width="wrap_content" android:layout_height="22dp" android:layout_gravity="bottom|center_horizontal" android:layout_marginBottom="4dp"
+                            android:gravity="center" android:paddingLeft="10dp" android:paddingRight="10dp" android:textSize="13sp" android:fontFamily="sans-serif-medium"
+                            android:textColor="?attr/srBrand" android:background="@drawable/bg_round_tonal" android:visibility="gone" />
+                    </FrameLayout>
+                </LinearLayout>
+                <LinearLayout android:id="@+id/oneTimeSection" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginLeft="16dp" android:orientation="vertical">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="28dp" android:orientation="horizontal" android:gravity="center_vertical">
+                        <TextView style="@style/Txt.Section" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Avulsos" />
+                        <TextView android:id="@+id/oneTimeMore" android:layout_width="wrap_content" android:layout_height="match_parent" android:gravity="center_vertical" android:paddingLeft="12dp"
+                            android:textSize="13sp" android:fontFamily="sans-serif-medium" android:textColor="?attr/srBrand" android:background="?attr/selectableItemBackground" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/oneTimeList" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/view_undo" />
+</FrameLayout>
